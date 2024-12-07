@@ -21,6 +21,11 @@ vagrant ssh
 Now you can ssh to the newly created virtual machine which should be ready
 to go.
 
+## Create the dummy collection
+
+The dummy collection is been used for testing purposes. The files to copy there are part of the repo:
+
+
 ## Create the settings file.
 
 Under your vagrant's machine home directory `/home/vagrant` create a new file
