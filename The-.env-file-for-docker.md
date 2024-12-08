@@ -1,5 +1,3 @@
-# .env File Configuration
-
 ## Overview
 
 The `.env` file is crucial for configuring environment-specific variables for
@@ -28,60 +26,60 @@ SHARED_DIR=<path-to-shared-directory>
 RAG_COLLECTION=<your-rag-collection-name>
 ```
 
-## Configuration Parameters
+The Configuration Parameters are the following:
 
-### OPENAI_API_KEY
+## OPENAI_API_KEY
 - **Description**: The API key for accessing OpenAI's services.
 - **Format**: String
 - **Example**: `OPENAI_API_KEY=sk-xxxxxx`
 
-### POSTGRES_DB
+## POSTGRES_DB
 - **Description**: The name of the PostgreSQL database.
 - **Format**: String
 - **Example**: `POSTGRES_DB=postgres`
 
-### POSTGRES_USER
+## POSTGRES_USER
 - **Description**: The username for accessing the PostgreSQL database.
 - **Format**: String
 - **Example**: `POSTGRES_USER=postgres`
 
-### POSTGRES_PASSWORD
+## POSTGRES_PASSWORD
 - **Description**: The password for accessing the PostgreSQL database.
 - **Format**: String
 - **Example**: `POSTGRES_PASSWORD=mypassword`
 
-### POSTGRES_PORT
+## POSTGRES_PORT
 - **Description**: The port number on which the PostgreSQL database is running.
 - **Format**: Integer
 - **Example**: `POSTGRES_PORT=5432`
 
-### POSTGRES_HOST
+## POSTGRES_HOST
 - **Description**: The hostname or IP address where the PostgreSQL database is hosted.
 - **Format**: String
 - **Example**: `POSTGRES_HOST=db_host`
 
-### EXTERNAL_FRONT_END_PORT
+## EXTERNAL_FRONT_END_PORT
 - **Description**: The external port number for accessing the RAGIT web application.
 - **Format**: Integer
 - **Example**: `EXTERNAL_FRONT_END_PORT=13133`
 
-### INTERNAL_FRONT_END_PORT
+## INTERNAL_FRONT_END_PORT
 - **Description**: The internal port number the frontend service listens on.
 - **Format**: Integer
 - **Example**: `INTERNAL_FRONT_END_PORT=8789`
 
-### VECTOR_DB_PROVIDER
+## VECTOR_DB_PROVIDER
 - **Description**: Specifies the vector database provider to be used. 
 - **Options**: `CHROMA` or `MILVUS`
 - **Example**: `VECTOR_DB_PROVIDER=CHROMA`
 
-### SHARED_DIR
+## SHARED_DIR
 - **Description**: The path to the shared directory that holds the data collection.
 - **Format**: Full path (String)
 - **Example**: `SHARED_DIR=/home/user/ragit-data`
 - **Note**: This path should be accessible by both the host and guest machine/containers.
 
-### RAG_COLLECTION
+## RAG_COLLECTION
 - **Description**: The name of the RAG collection to be used.
 - **Format**: String
 - **Example**: `RAG_COLLECTION=stories`
