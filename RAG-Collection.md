@@ -44,7 +44,7 @@ The `ragit` command is available from anywhere under the VM and can be used to
 interact with the backend of the RAGit service. More precisely, the following
 is the available functionality:
 
-### Display Available RAG Collections
+## Display Available RAG Collections
 
 List all available RAG collections using the following command:
 
