@@ -377,7 +377,11 @@ click in `History` option as can be seen here:
 ![image](https://github.com/user-attachments/assets/33400191-ab3d-44c7-b644-5caac3640c34)
 
 
+**Viewing the full document where the chunk is coming from**
 
+By clicking the link to the name of the document we can see the full document where the chunk is coming from:
+
+![image](https://github.com/user-attachments/assets/69b93cd7-ded8-4262-8ed2-fb3e92c91bc7)
 
 
 
