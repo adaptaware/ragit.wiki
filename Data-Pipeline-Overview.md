@@ -1,5 +1,3 @@
-# Data Pipeline Overview
-
 ## Introduction
 
 The data pipeline in RAGit is engineered to ensure the seamless transformation of raw documents into actionable insights within a Retrieval Augmented Generation (RAG) solution. This document provides a high-level overview of each stage in the pipeline, emphasizing key processes involved.
