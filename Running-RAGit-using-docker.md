@@ -13,7 +13,7 @@ version: "3.8"
 
 services:
     frontend:
-      image: adaptaware/ragit:0.92
+      image: adaptaware/ragit:1.0
       environment:
         - OPENAI_API_KEY=${OPENAI_API_KEY}
         - SERVICE_PORT=${INTERNAL_FRONT_END_PORT}
@@ -24,7 +24,7 @@ services:
       ports:
         - "${EXTERNAL_FRONT_END_PORT}:${INTERNAL_FRONT_END_PORT}"
     backend:
-        image: adaptaware/ragit-back-end:0.1
+        image: adaptaware/ragit-back-end:1.0
         environment:
             - OPENAI_API_KEY=${OPENAI_API_KEY}
             - POSTGRES_DB=${POSTGRES_DB}
