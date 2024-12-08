@@ -1,6 +1,3 @@
-
-# Creating a Custom RAG Collection
-
 ## Overview
 
 A RAG collection is a fundamental component of the RAGit system. It is uniquely
@@ -32,7 +29,7 @@ mkdir -p ~/ragit-data/<collection-name>/documents
 
 Replace `<collection-name>` with the desired name for your collection.
 
-### Copy Relevant Documents
+## Copy Relevant Documents
 
 After you create the above directory, copy all relevant documents into the
 newly created `documents` directory:
@@ -63,7 +60,7 @@ mycode
 stories
 ```
 
-### Show the Statistics for a RAG Collection
+## Show the Statistics for a RAG Collection
 
 Display statistics for a specific RAG collection using the following command,
 replacing `<collection-name>` with your collection's name:
@@ -86,7 +83,7 @@ inserted to vectordb.....: 21
 to insert to vector db...: 0
 ```
 
-### Process the Data for a RAG Collection
+## Process the Data for a RAG Collection
 
 Process the available documents for a specific RAG collection using the
 following command, replacing `<collection-name>` with your collection's name:
