@@ -1,4 +1,4 @@
-# Backing up and Restoring a ragit collection
+## Backing up and Restoring a ragit collection
 
 The structure of the directory holding your ragit collection should be the
 following:
@@ -12,7 +12,7 @@ following:
     └── <your-collection-name>-chroma-vector.db
 ```
 
-### Backup the psql database
+## Backup the psql database
 
 In postgres there should be a database named <your-collection-name> which holds
 the chunks used and also information about what has been inserted to the
@@ -36,7 +36,7 @@ This tarball we can move it to any directory we like to use as the backup
 container.
 
 
-### Restoring a RAG collection
+## Restoring a RAG collection
 
 To restore a RAG collection using its backup tarball we can use the
 `restore_backup.py` python script that is locatio under the
