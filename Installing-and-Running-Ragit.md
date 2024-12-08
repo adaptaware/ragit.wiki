@@ -367,6 +367,7 @@ then use the user name and password to login to the front end.
 Once we are signed in, the environment should look familier to other chatbots.
 
 
+![image](https://github.com/user-attachments/assets/6d8951a6-c382-44b3-8689-9b0d70a8243a)
 
 
 
