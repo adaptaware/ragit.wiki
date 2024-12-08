@@ -19,7 +19,7 @@ related data will exist under the following directory:
 To create a new RAG collection, you need to prepare the documents directory
 where your collection's documents will be stored.
 
-### Create a Directory
+**Create a Directory**
 
 Create a directory to store your collection's documents:
 
