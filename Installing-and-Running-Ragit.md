@@ -344,8 +344,7 @@ The server was started in port `13131` while the port to access it from the
 line:
 
 ```
-      # Forward ragit's UI port from guest to host
-      config.vm.network "forwarded_port", guest: 13131, host: 13132
+config.vm.network "forwarded_port", guest: 13131, host: 13132
 ```
 
 thus in this case the port will be 13132 (it can be anything else is convinient
