@@ -1,79 +1,54 @@
 # Data Pipeline Overview
 
-## Overview
+## Introduction
 
-The data pipeline in RAGit is designed to facilitate the seamless flow of data
-from raw documents to actionable information in a Retrieval Augmented
-Generation (RAG) solution. This page provides a high-level overview of each
-stage in the pipeline, highlighting the key processes involved.
+The data pipeline in RAGit is engineered to ensure the seamless transformation of raw documents into actionable insights within a Retrieval Augmented Generation (RAG) solution. This document provides a high-level overview of each stage in the pipeline, emphasizing key processes involved.
 
-## Stages of the Data Pipeline
+## Document Ingestion
 
-### Document Collection
+Documents can be ingested simply by placing them into the designated documents directory for the RAG collection within the shared directory. The system currently supports PDF, DOCX, Python, and Markdown formats, with additional data types to be incorporated as the project evolves.
 
-The backend process begins by gathering all supported documents (PDF, DOCX, and
-Markdown) from a designated directory. These documents serve as the foundation
-for RAG creation.
+## Document ETL Process
 
-### Document Splitting and Database Insertion
+After documents are placed in the designated directory, they must undergo processing to facilitate splitting, embedding, and storage into the vector database, enabling RAG querying capabilities.
 
-Once the documents are collected, they are divided into smaller chunks for
-easier processing and searchability. Each document is split into chunks based
-on defined criteria (e.g., paragraph breaks, sentence boundaries).
+### PDF File Processing
 
-- **Database Insertion**: These chunks are then stored in a relational
-  database. This process is incremental, allowing the database to be updated
-  without requiring all documents upfront.
+PDF files are initially converted to images, with each page represented as a separate image. These images are then transformed into Markdown format. Following this conversion, the subsequent steps—embedding calculation and storage in the vector database—proceed just as they do for other Markdown documents.
 
-- **Splitting pdf files**
+### Document Splitting
 
-Pdf files are firstly been converted to images (one image per page) and then
-each images is converted to a markdown. Once the markdown is created then all
-the rest of the process (finding embeddings and storing to the vector database)
-are following the same exact process as any other markdown.
+Once collected, documents are divided into smaller chunks to enhance processing efficiency and searchability. Splitting is based on specific criteria, such as paragraph breaks or sentence boundaries.
 
+### Database Insertion
 
-### Embedding Calculation and Insertion
+The resultant chunks are stored incrementally in a relational database, allowing for updates without the necessity of upfront ingestion of all documents.
 
-To enable vector-based search, embeddings are computed for each chunk stored in
-the database. Embeddings are numerical representations of the text that capture
-its semantic meaning.
+### Embedding Calculation and Storage
 
-- **Embedding Calculation**: A dedicated process identifies chunks in the
-  database that lack embeddings.
+To facilitate vector-based search, embeddings—numerical representations capturing the semantic meaning of text—are computed for each chunk in the database.
 
-- **Embedding Insertion**: These embeddings are then calculated and stored back
-  into the database.
+- **Embedding Calculation**: A dedicated process identifies chunks lacking embeddings.
+- **Embedding Storage**: Calculated embeddings are stored back in the database.
 
 ### Vector Database Construction
 
-The vector database is constructed or updated using the embeddings stored in
-the relational database. This step allows for the efficient retrieval of
-relevant chunks based on semantic similarity.
+Using the stored embeddings, the vector database is either constructed or updated, enabling efficient retrieval of relevant chunks based on semantic similarity.
 
-- **Vector Database Update**: Embeddings are indexed in the vector database,
-  enabling search operations that return chunks similar to a given query.
+- **Vector Database Update**: Embeddings are indexed, allowing for search operations that return similar chunks in response to a query.
 
-### Front End Deployment
+### Frontend Deployment
 
-The vector database and web service frontend are deployed to a web server,
-making the RAG solution accessible to users.
+The vector database and web service frontend are deployed on a web server, making the RAG solution accessible to users.
 
-- **Web Service**: The web service interacts with the vector database to
-  retrieve relevant chunks in response to user queries.
+- **Web Service**: This service interfaces with the vector database to fetch relevant chunks based on user queries.
 
-### Evaluation and Improvements
+### Evaluation and Enhancement
 
-User interactions with the frontend are monitored to collect feedback and
-evaluate the performance of the RAG solution. This feedback loop informs
-periodic updates and improvements to the data pipeline.
+User interactions with the frontend are monitored to gather feedback and evaluate the RAG solution’s performance. This feedback loop informs regular updates and enhancements to the data pipeline.
 
-- **User Feedback**: Collects user evaluations (e.g., thumbs up or down) to
-  assess the quality of the responses.
-
-- **Periodic Updates**: Utilizes feedback to periodically update the vector
-  database, refine prompts, and improve other components affecting the
-  solution's quality.
+- **User Feedback**: Captures user assessments (e.g., thumbs up or down) to evaluate response quality.
+- **Periodic Updates**: Utilizes feedback to regularly update the vector database, refine prompts, and improve other solution components.
 
 ## High-Level Data Pipeline Workflow
 
@@ -84,24 +59,20 @@ periodic updates and improvements to the data pipeline.
    - Split documents into chunks.
    - Insert chunks into the relational database.
 
-3. **Embedding Calculation and Insertion**
-   - Identify chunks without embeddings.
-   - Calculate and insert embeddings into the database.
+3. **Embedding Calculation and Storage**
+   - Identify chunks lacking embeddings.
+   - Calculate and store embeddings in the database.
 
 4. **Vector Database Construction**
-   - Index embeddings in the vector database.
+   - Index embeddings within the vector database.
 
-5. **Front End Deployment**
-   - Deploy the vector database and web service frontend to a web server.
+5. **Frontend Deployment**
+   - Deploy the vector database and web service frontend on a web server.
 
-6. **Evaluation and Improvements**
-   - Collect user feedback to evaluate performance.
-   - Periodically update and improve the data pipeline.
+6. **Evaluation and Enhancement**
+   - Gather user feedback for performance evaluation.
+   - Regularly update and improve the data pipeline based on feedback.
 
-## Summary
+## Conclusion
 
-The data pipeline in RAGit is a comprehensive and iterative process that
-transforms raw documents into a usable and efficient RAG solution. By following
-these stages, RAGit ensures that data is accurately processed, indexed, and
-made accessible for retrieval augmented generation tasks, enabling robust and
-effective applications.
+The data pipeline in RAGit is a detailed and iterative process that transforms raw documents into a robust and efficient RAG solution. By adhering to these stages, RAGit ensures precise processing, indexing, and accessibility of data for retrieval-augmented generation tasks, supporting effective applications.
