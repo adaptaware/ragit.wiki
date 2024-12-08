@@ -369,11 +369,12 @@ Once we are signed in, the environment should look familier to other chatbots.
 
 ![image](https://github.com/user-attachments/assets/6d8951a6-c382-44b3-8689-9b0d70a8243a)
 
+**Checking the chunks for the response**
+
 If we want to see the documents where the above response was originated from we 
 click in `History` option as can be seen here:
-
  
-
+![image](https://github.com/user-attachments/assets/33400191-ab3d-44c7-b644-5caac3640c34)
 
 
 
