@@ -12,38 +12,38 @@ Documents can be ingested simply by placing them into the designated documents d
 
 After documents are placed in the designated directory, they must undergo processing to facilitate splitting, embedding, and storage into the vector database, enabling RAG querying capabilities.
 
-### PDF File Processing
+## PDF File Processing
 
 PDF files are initially converted to images, with each page represented as a separate image. These images are then transformed into Markdown format. Following this conversion, the subsequent steps—embedding calculation and storage in the vector database—proceed just as they do for other Markdown documents.
 
-### Document Splitting
+## Document Splitting
 
 Once collected, documents are divided into smaller chunks to enhance processing efficiency and searchability. Splitting is based on specific criteria, such as paragraph breaks or sentence boundaries.
 
-### Database Insertion
+## Database Insertion
 
 The resultant chunks are stored incrementally in a relational database, allowing for updates without the necessity of upfront ingestion of all documents.
 
-### Embedding Calculation and Storage
+## Embedding Calculation and Storage
 
 To facilitate vector-based search, embeddings—numerical representations capturing the semantic meaning of text—are computed for each chunk in the database.
 
 - **Embedding Calculation**: A dedicated process identifies chunks lacking embeddings.
 - **Embedding Storage**: Calculated embeddings are stored back in the database.
 
-### Vector Database Construction
+## Vector Database Construction
 
 Using the stored embeddings, the vector database is either constructed or updated, enabling efficient retrieval of relevant chunks based on semantic similarity.
 
 - **Vector Database Update**: Embeddings are indexed, allowing for search operations that return similar chunks in response to a query.
 
-### Frontend Deployment
+## Frontend Deployment
 
 The vector database and web service frontend are deployed on a web server, making the RAG solution accessible to users.
 
 - **Web Service**: This service interfaces with the vector database to fetch relevant chunks based on user queries.
 
-### Evaluation and Enhancement
+## Evaluation and Enhancement
 
 User interactions with the frontend are monitored to gather feedback and evaluate the RAG solution’s performance. This feedback loop informs regular updates and enhancements to the data pipeline.
 
